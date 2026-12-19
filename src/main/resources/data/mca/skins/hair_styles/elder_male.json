@@ -1,0 +1,62 @@
+{
+  "mca:skins/hair/male/elder_full_white.png": {
+    "gender": "male",
+    "base": "mca:skins/hair/male/elder_full_white.png",
+    "exclude": true
+  },
+  "mca:skins/hair/male/elder_fringe_short.png": {
+    "gender": "male",
+    "base": "mca:skins/hair/male/elder_fringe_short.png",
+    "exclude": true
+  },
+  "mca:skins/hair/male/elder_m_shape.png": {
+    "gender": "male",
+    "base": "mca:skins/hair/male/elder_m_shape.png",
+    "exclude": true
+  },
+  "mca:skins/hair/male/elder_widow_peak.png": {
+    "gender": "male",
+    "base": "mca:skins/hair/male/elder_widow_peak.png",
+    "exclude": true
+  },
+  "mca:skins/hair/male/elder_horseshoe_thick.png": {
+    "gender": "male",
+    "base": "mca:skins/hair/male/elder_horseshoe_thick.png",
+    "exclude": true
+  },
+  "mca:skins/hair/male/elder_top_patch.png": {
+    "gender": "male",
+    "base": "mca:skins/hair/male/elder_top_patch.png",
+    "exclude": true
+  },
+  "mca:skins/hair/male/elder_back_band.png": {
+    "gender": "male",
+    "base": "mca:skins/hair/male/elder_back_band.png",
+    "exclude": true
+  },
+  "mca:skins/hair/male/elder_side_island.png": {
+    "gender": "male",
+    "base": "mca:skins/hair/male/elder_side_island.png",
+    "exclude": true
+  },
+  "mca:skins/hair/male/elder_crown_stubble.png": {
+    "gender": "male",
+    "base": "mca:skins/hair/male/elder_crown_stubble.png",
+    "exclude": true
+  },
+  "mca:skins/hair/male/elder_horseshoe_thin.png": {
+    "gender": "male",
+    "base": "mca:skins/hair/male/elder_horseshoe_thin.png",
+    "exclude": true
+  },
+  "mca:skins/hair/male/elder_sparse_all.png": {
+    "gender": "male",
+    "base": "mca:skins/hair/male/elder_sparse_all.png",
+    "exclude": true
+  },
+  "mca:skins/hair/male/elder_near_bald.png": {
+    "gender": "male",
+    "base": "mca:skins/hair/male/elder_near_bald.png",
+    "exclude": true
+  }
+}

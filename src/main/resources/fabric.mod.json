@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "lifetimes",
+  "version": "1.3.0+26.2",
+  "name": "MCA Lifetimes",
+  "icon": "assets/mca-age/icon.png",
+  "description": "为 MCA Reborn 增加村民年龄、寿命、衰老外观、婚育限制、婴儿喂养、士兵系统、监狱系统与死亡讣告墓碑系统",
+  "authors": [
+    "MingTian2336"
+  ],
+  "license": "GPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.mcamod.age.McaAgeMod"
+    ],
+    "client": [
+      "com.mcamod.age.client.McaAgeClient"
+    ],
+    "modmenu": [
+      "com.mcamod.age.client.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "mca-age.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "mca": ">=8.2.2 <8.3.0",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
+

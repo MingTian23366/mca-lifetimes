@@ -1,0 +1,27 @@
+# Build output
+/build/
+/build-cp.txt
+*.jar
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local run data
+/run/
+/logs/
+/config/
